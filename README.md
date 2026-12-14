@@ -53,7 +53,8 @@ Baseline (Parametric LLM without tools/evidence) frequently misestimated specifi
 
 Spatial + PDF Agent anchored numerical answers to exact EPSG:2326 geometry computations, cited verified s_stt_2_e.pdf page numbers, and explicitly flagged out-of-scope queries belonging to LandsD lease terms or BD building regulations.
 ```text
-## 5. # 1. Create and activate virtual environment
+## 5. Quick Start / 本地运行方式
+# 1. Create and activate virtual environment
 python -m venv venv
 .\venv\Scripts\Activate.ps1
 
