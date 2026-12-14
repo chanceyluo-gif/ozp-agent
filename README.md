@@ -45,14 +45,14 @@ ozp-agent/
 ├── input_redlines/              # Sample & custom project redline GeoJSON files
 ├── output/                      # Cleaned layers, audit reports, and benchmark comparison records
 ├── .env.example                 # Environment variable template (API key excluded via .gitignore)
-```text
+```
 ## 4. Evaluation Summary / 对比评测摘要
 Using a 10-question benchmark (output/benchmark_10q_comparison.md) covering parcel geometry, BHC/NBA deductions, statutory page citations, and cross-departmental boundaries:
 
 Baseline (Parametric LLM without tools/evidence) frequently misestimated specific parcel areas (e.g., approximating a 151.7 ha Green Belt parcel as ~126 ha or misstating height limits) and guessed generic page ranges.
 
 Spatial + PDF Agent anchored numerical answers to exact EPSG:2326 geometry computations, cited verified s_stt_2_e.pdf page numbers, and explicitly flagged out-of-scope queries belonging to LandsD lease terms or BD building regulations.
-```text
+```
 ## 5. Quick Start / 本地运行方式
 # 1. Create and activate virtual environment
 python -m venv venv
