@@ -1,0 +1,245 @@
+[
+  {
+    "project_id": "case1_it_nba_multi_bhc",
+    "project_name": "拟建创科研发中心（跨限高+压NBA）",
+    "source_file": "input_redlines\\case1_it_nba_multi_bhc.geojson",
+    "verdict": "🟠 附条件合规（存在 NBA 退让或多档限高约束，须在总平设计中响应）",
+    "gross_area_sqm": 54749.12,
+    "gross_area_ha": 5.4749,
+    "net_buildable_sqm": 46934.5,
+    "net_buildable_pct": 85.73,
+    "out_of_plan_sqm": 0.0,
+    "unzoned_road_sqm": 0.0,
+    "nba_overlap_sqm": 7814.62,
+    "sliver_filtered_count": 0,
+    "clashes": [
+      "⛔ 压占非建筑用地 (NBA)：7,814.6 ㎡ (14.3%)，建楼须退让",
+      "📐 红线横跨 3 个不同高度管制区 (BHCB=15, BHCB=35, BHCB=75)，总平排布须分梯级控高"
+    ],
+    "zone_breakdown": [
+      {
+        "zone_label": "OU",
+        "clean_zone_name": "OU (INNOVATION AND TECHNOLOGY)",
+        "overlap_sqm": 54749.12,
+        "overlap_pct": 100.0,
+        "is_eco_redline": false,
+        "rules": {
+          "search_terms": [
+            "INNOVATION AND TECHNOLOGY"
+          ],
+          "notes_pages": [
+            18,
+            19
+          ],
+          "explanatory_pages": [
+            56
+          ],
+          "snippets": [
+            {
+              "page": 18,
+              "excerpt": "nditions on application  to the Town Planning Board    For “Innovation and Technology” Only    Ambulance Depot  Animal Quarantine Centre   (in Government building only)  Broadcasting, Television and/or Film Studio  Cargo Handling and Forwarding Facilities  Creative Industries  Eating Place  Educational Institution  Exhibition or Convention Hall  Field Study/Education/Visitor Centre  Flat (Staff Quarters only)  Govern"
+            },
+            {
+              "page": 19,
+              "excerpt": "(excluding Dangerous Goods  Godown)  Wholesale Trade        Planning Intention    This zone is intended primarily to provide development space for accommodating a variety of  innovation and technology uses, including research and development, production activities, data centre,  staff  accommodation/talent  apartment,  supporting  commercial/retail  facilities  and  other  complementary infrastructure.      Remarks"
+            }
+          ]
+        }
+      }
+    ],
+    "bhc_breakdown": [
+      {
+        "bhc_type": "BHCB",
+        "bhc_value": "15",
+        "overlap_sqm": 24309.25,
+        "overlap_pct": 44.4
+      },
+      {
+        "bhc_type": "BHCB",
+        "bhc_value": "35",
+        "overlap_sqm": 20687.55,
+        "overlap_pct": 37.79
+      },
+      {
+        "bhc_type": "NBA",
+        "bhc_value": "NBA",
+        "overlap_sqm": 7814.62,
+        "overlap_pct": 14.27
+      },
+      {
+        "bhc_type": "BHCB",
+        "bhc_value": "75",
+        "overlap_sqm": 1937.7,
+        "overlap_pct": 3.54
+      }
+    ],
+    "adjacent_zones_25m": [
+      "OU (INNOVATION AND TECHNOLOGY)"
+    ],
+    "adjacent_road_corridor": false
+  },
+  {
+    "project_id": "case2_clash_it_gb_road",
+    "project_name": "带病报批方案（误跨GB绿化带+道路）",
+    "source_file": "input_redlines\\case2_clash_it_gb_road.geojson",
+    "verdict": "🔴 高风险冲突（存在生态红线/道路走廊/越界侵占，建议调整项目红线）",
+    "gross_area_sqm": 16900.0,
+    "gross_area_ha": 1.69,
+    "net_buildable_sqm": 6299.81,
+    "net_buildable_pct": 37.28,
+    "out_of_plan_sqm": 0.0,
+    "unzoned_road_sqm": 0.0,
+    "nba_overlap_sqm": 0.0,
+    "sliver_filtered_count": 0,
+    "clashes": [
+      "🌲 触碰生态管制红线 GB：10,600.2 ㎡ (62.72%)"
+    ],
+    "zone_breakdown": [
+      {
+        "zone_label": "GB",
+        "clean_zone_name": "GB",
+        "overlap_sqm": 10600.19,
+        "overlap_pct": 62.72,
+        "is_eco_redline": true,
+        "rules": {
+          "search_terms": [
+            "GREEN BELT"
+          ],
+          "notes_pages": [
+            19,
+            24,
+            25,
+            26
+          ],
+          "explanatory_pages": [
+            64
+          ],
+          "snippets": [
+            {
+              "page": 19,
+              "excerpt": "(excluding Dangerous Goods  Godown)  Wholesale Trade        Planning Intention    This zone is intended primarily to provide development space for accommodating a variety of  innovation and technology uses, including research and development, production activities, data centre,  staff  accommodation/talent  apartment,  supporting  commercial/retail  facilities  and  other  complementary infrastructure.      Remarks"
+            },
+            {
+              "page": 24,
+              "excerpt": "- 17 -  S/STT/2    GREEN BELT    Column 1  Uses always permitted  Column 2  Uses that may be permitted with or  without conditions on application  to the Town Planning Board      Agricultural Use  Barbecue Spot  Government Use (Police Reporting Centre only)  Nature Reserve  Nature Trail  On-Farm Domestic Structure  Picnic Area  Public Convenience  Tent Camping Ground  Wild Animals Protection Area    Animal Boarding E"
+            }
+          ]
+        }
+      },
+      {
+        "zone_label": "OU",
+        "clean_zone_name": "OU (INNOVATION AND TECHNOLOGY)",
+        "overlap_sqm": 6299.81,
+        "overlap_pct": 37.28,
+        "is_eco_redline": false,
+        "rules": {
+          "search_terms": [
+            "INNOVATION AND TECHNOLOGY"
+          ],
+          "notes_pages": [
+            18,
+            19
+          ],
+          "explanatory_pages": [
+            56
+          ],
+          "snippets": [
+            {
+              "page": 18,
+              "excerpt": "nditions on application  to the Town Planning Board    For “Innovation and Technology” Only    Ambulance Depot  Animal Quarantine Centre   (in Government building only)  Broadcasting, Television and/or Film Studio  Cargo Handling and Forwarding Facilities  Creative Industries  Eating Place  Educational Institution  Exhibition or Convention Hall  Field Study/Education/Visitor Centre  Flat (Staff Quarters only)  Govern"
+            },
+            {
+              "page": 19,
+              "excerpt": "(excluding Dangerous Goods  Godown)  Wholesale Trade        Planning Intention    This zone is intended primarily to provide development space for accommodating a variety of  innovation and technology uses, including research and development, production activities, data centre,  staff  accommodation/talent  apartment,  supporting  commercial/retail  facilities  and  other  complementary infrastructure.      Remarks"
+            }
+          ]
+        }
+      }
+    ],
+    "bhc_breakdown": [
+      {
+        "bhc_type": "BHCB",
+        "bhc_value": "115",
+        "overlap_sqm": 6299.81,
+        "overlap_pct": 37.28
+      }
+    ],
+    "adjacent_zones_25m": [
+      "GB",
+      "MRDJ",
+      "OU (INNOVATION AND TECHNOLOGY)"
+    ],
+    "adjacent_road_corridor": false
+  },
+  {
+    "project_id": "case3_transport_clean",
+    "project_name": "交通枢纽配套项目（纯净合规样本）",
+    "source_file": "input_redlines\\case3_transport_clean.geojson",
+    "verdict": "✅ 初步合规（未检出越界、道路侵占、生态红线或 NBA 冲突）",
+    "gross_area_sqm": 18000.0,
+    "gross_area_ha": 1.8,
+    "net_buildable_sqm": 18000.0,
+    "net_buildable_pct": 100.0,
+    "out_of_plan_sqm": 0.0,
+    "unzoned_road_sqm": 0.0,
+    "nba_overlap_sqm": 0.0,
+    "sliver_filtered_count": 0,
+    "clashes": [],
+    "zone_breakdown": [
+      {
+        "zone_label": "OU",
+        "clean_zone_name": "OU (RAILWAY TERMINUS AND PUBLIC TRANSPORT TERMINUS)",
+        "overlap_sqm": 18000.0,
+        "overlap_pct": 100.0,
+        "is_eco_redline": false,
+        "rules": {
+          "search_terms": [
+            "RAILWAY TERMINUS",
+            "RAILWAY",
+            "PUBLIC TRANSPORT"
+          ],
+          "notes_pages": [
+            8,
+            9,
+            10,
+            12,
+            14,
+            15,
+            16,
+            17,
+            18,
+            20,
+            22,
+            24
+          ],
+          "explanatory_pages": [
+            46,
+            48,
+            50,
+            51,
+            58,
+            59,
+            60,
+            61
+          ],
+          "snippets": [
+            {
+              "page": 8,
+              "excerpt": "- 1 -  S/STT/2    RESIDENTIAL (GROUP A)    Column 1  Uses always permitted  Column 2  Uses that may be permitted with or  without conditions on application  to the Town Planning Board      Ambulance Depot  Flat  Government Refuse Collection Point  Government Use (not elsewhere specified)  House  Library  Market  Place of Recreation, Sports or Culture  Public Clinic  Public Convenience  Public Transport Terminus or St"
+            },
+            {
+              "page": 9,
+              "excerpt": "- 2 -  S/STT/2    RESIDENTIAL (GROUP A) (Cont’d)    Planning Intention    This zone is intended primarily for high-density residential developments. Commercial uses are  always permitted on the lowest three floors of a building or in the purpose-designed non-residential  portion of an existing building.      Remarks    (a)  On land designated “Residential (Group A)1”, no new development, or addition, alteration  and/"
+            }
+          ]
+        }
+      }
+    ],
+    "bhc_breakdown": [],
+    "adjacent_zones_25m": [
+      "CA",
+      "OU (RAILWAY TERMINUS AND PUBLIC TRANSPORT TERMINUS)"
+    ],
+    "adjacent_road_corridor": false
+  }
+]

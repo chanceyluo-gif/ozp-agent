@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "case2_clash_it_gb_road",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::2326" } },
+"features": [
+{ "type": "Feature", "properties": { "project_id": "case2_clash_it_gb_road", "project_name": "带病报批方案（误跨GB绿化带+道路）" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 824568.793999999761581, 839226.55599999986589 ], [ 824568.793999999761581, 839356.55599999986589 ], [ 824698.793999999761581, 839356.55599999986589 ], [ 824698.793999999761581, 839226.55599999986589 ], [ 824568.793999999761581, 839226.55599999986589 ] ] ] } }
+]
+}

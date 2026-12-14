@@ -1,0 +1,200 @@
+[
+  {
+    "focus_cluster": "创科用地 OU(I&T)",
+    "spatial_facts": {
+      "parcel_index": 9,
+      "zone_label": "OU",
+      "clean_zone_name": "OU (INNOVATION AND TECHNOLOGY)",
+      "area_sqm": 700542.28,
+      "area_ha": 70.0542,
+      "bhc_overlaps": [
+        {
+          "bhc_row_id": 56,
+          "bhc_type": "BHCB",
+          "bhc_value": "75",
+          "overlap_sqm": 384152.91,
+          "overlap_pct": 54.84
+        },
+        {
+          "bhc_row_id": 58,
+          "bhc_type": "BHCB",
+          "bhc_value": "15",
+          "overlap_sqm": 112982.2,
+          "overlap_pct": 16.13
+        },
+        {
+          "bhc_row_id": 57,
+          "bhc_type": "BHCB",
+          "bhc_value": "35",
+          "overlap_sqm": 109812.2,
+          "overlap_pct": 15.68
+        },
+        {
+          "bhc_row_id": 40,
+          "bhc_type": "BHCB",
+          "bhc_value": "125",
+          "overlap_sqm": 53104.32,
+          "overlap_pct": 7.58
+        },
+        {
+          "bhc_row_id": 43,
+          "bhc_type": "NBA",
+          "bhc_value": "NBA",
+          "overlap_sqm": 39722.81,
+          "overlap_pct": 5.67
+        }
+      ]
+    },
+    "risk_flags": [
+      "📏 涉及高度/楼宇管制 (BHCB = 75)，重叠 384152.91 ㎡（占 54.84%），需核对图则高度限值与豁免条款。",
+      "📏 涉及高度/楼宇管制 (BHCB = 15)，重叠 112982.2 ㎡（占 16.13%），需核对图则高度限值与豁免条款。",
+      "📏 涉及高度/楼宇管制 (BHCB = 35)，重叠 109812.2 ㎡（占 15.68%），需核对图则高度限值与豁免条款。",
+      "📏 涉及高度/楼宇管制 (BHCB = 125)，重叠 53104.32 ㎡（占 7.58%），需核对图则高度限值与豁免条款。",
+      "⚠️ 触及非建筑用地 (NBA) 管制，重叠 39722.81 ㎡（占该地块 5.67%），需核查退线与禁建/限制条件。"
+    ],
+    "rule_references": {
+      "search_terms": [
+        "INNOVATION AND TECHNOLOGY"
+      ],
+      "matched_pages": [
+        18,
+        19,
+        34,
+        56
+      ],
+      "snippets": [
+        {
+          "page": 18,
+          "excerpt": "HER SPECIFIED USES (Cont’d)    Column 1  Uses always permitted  Column 2  Uses that may be permitted with or  without conditions on application  to the Town Planning Board    For “Innovation and Technology” Only    Ambulance Depot  Animal Quarantine Centre   (in Government building only)  Broadcasting, Television and/or Film Studio  Cargo Handling and Forwarding Facilities  Creative Industries  Eating Place  Educational Institution  Exhibition or Convention Hall  Field Study/Education/Visitor Centre  Flat (Staff Qu"
+        },
+        {
+          "page": 19,
+          "excerpt": "HER SPECIFIED USES (Cont’d)    Column 1  Uses always permitted  Column 2  Uses that may be permitted with or  without conditions on application  to the Town Planning Board    For “Innovation and Technology” Only (Cont’d)    Resource Recovery Park  School  Shop and Services  Social Welfare Facility  Training Centre  Utility Installation for Private Project  Vehicle Repair Workshop  Warehouse (excluding Dangerous Goods  Godown)  Wholesale Trade        Planning Intention    This zone is intended primarily to provide d"
+        },
+        {
+          "page": 34,
+          "excerpt": "ent Strategy putting forward the proposal  of developing the NM into an international I&T hub which included a  comprehensive San Tin Technopole comprising the Hong Kong-Shenzhen  Innovation and Technology Park (HSITP) at the Loop and the area around  STLMC. The Government further promulgated the NM Action Agenda 2023  in October 2023 to include the Technopole as part of the ‘I&T Zone’1. Under    1 The NM Action Agenda 2023 divided the NM into four major zones, each with distinctive strategic positioning  and devel"
+        }
+      ]
+    }
+  },
+  {
+    "focus_cluster": "交通相关 OU",
+    "spatial_facts": {
+      "parcel_index": 119,
+      "zone_label": "OU",
+      "clean_zone_name": "OU (RAILWAY TERMINUS AND PUBLIC TRANSPORT TERMINUS)",
+      "area_sqm": 63725.51,
+      "area_ha": 6.3726,
+      "bhc_overlaps": []
+    },
+    "risk_flags": [
+      "ℹ️ 当前 BHC 图层中未检出与该地块的几何重叠记录，仍需结合图则注释与规划大纲核对一般管制。"
+    ],
+    "rule_references": {
+      "search_terms": [
+        "RAILWAY",
+        "PUBLIC TRANSPORT"
+      ],
+      "matched_pages": [
+        4,
+        5,
+        8,
+        9,
+        10,
+        12,
+        14,
+        15,
+        16,
+        17,
+        18,
+        20,
+        22,
+        24,
+        33,
+        36,
+        42,
+        43,
+        44,
+        45,
+        46,
+        48,
+        50,
+        51,
+        58,
+        59,
+        60,
+        61,
+        63,
+        67,
+        68,
+        73
+      ],
+      "snippets": [
+        {
+          "page": 4,
+          "excerpt": "by the Town Planning Board in respect of the site of the use or material change of use or  development or redevelopment shall lapse.    (6)  Road junctions, alignment of roads and railway tracks, and boundaries between zones may be  subject to minor adjustments as detailed planning proceeds.    (7)  The following uses or developments are always permitted on land falling within the boundaries  of the Plan except (a) where the uses or developments are specified in Column 2 of the Notes  of individual zones or (b) as"
+        },
+        {
+          "page": 5,
+          "excerpt": "specified in paragraphs  (7)(a) to (7)(d) and (7)(g) above and those specified below require permission from the Town  Planning Board:    road, toll plaza, on-street vehicle park, railway station and railway track.      (10)  (a)  Except in areas zoned “Conservation Area” or “Conservation Area (1)”, temporary use  or development of any land or temporary use of an existing building not exceeding a  period of two months is always permitted provided that no site formation (filling or  excavation) is carried out and th"
+        },
+        {
+          "page": 8,
+          "excerpt": "thhouse/    Massage Establishment  Eating Place  Educational Institution  Exhibition or Convention Hall  Hospital  Hotel  Institutional Use (not elsewhere specified)  Mass Transit Railway Vent Shaft and/or    Other Structure above Ground Level    other than Entrances  Office  Petrol Filling Station  Place of Entertainment  Private Club  Public Transport Terminus or Station  (not elsewhere specified)  Public Utility Installation  Religious Institution  School (not elsewhere specified)  Shop and Services (not elsewhe"
+        }
+      ]
+    }
+  },
+  {
+    "focus_cluster": "绿化地带 GB",
+    "spatial_facts": {
+      "parcel_index": 122,
+      "zone_label": "GB",
+      "clean_zone_name": "GB",
+      "area_sqm": 1516953.19,
+      "area_ha": 151.6953,
+      "bhc_overlaps": [
+        {
+          "bhc_row_id": 55,
+          "bhc_type": "BHCB",
+          "bhc_value": "100",
+          "overlap_sqm": 0.0,
+          "overlap_pct": 0.0
+        }
+      ]
+    },
+    "risk_flags": [
+      "📏 涉及高度/楼宇管制 (BHCB = 100)，重叠 0.0 ㎡（占 0.0%），需核对图则高度限值与豁免条款。",
+      "🚫 属于绿化地带 (Green Belt)，一般推定不准进行发展，若涉及建设需重点核查法定用途与城规会申请门槛。"
+    ],
+    "rule_references": {
+      "search_terms": [
+        "GREEN BELT"
+      ],
+      "matched_pages": [
+        7,
+        19,
+        24,
+        25,
+        26,
+        31,
+        64
+      ],
+      "snippets": [
+        {
+          "page": 7,
+          "excerpt": "f Uses          Page    RESIDENTIAL (GROUP A)      1  VILLAGE TYPE DEVELOPMENT      3  GOVERNMENT, INSTITUTION OR COMMUNITY      5  OPEN SPACE      7  OTHER SPECIFIED USES      8  GREEN BELT      17  CONSERVATION AREA  20  CONSERVATION AREA (1)      21"
+        },
+        {
+          "page": 19,
+          "excerpt": "Plan may be considered by the Town  Planning Board on application under section 16 of the Town Planning Ordinance.    (d)  On land previously falling within “Conservation Area”, “Green Belt”, “Other Specified Uses”  annotated “Comprehensive Development and Wetland Enhancement Area”, “Other Specified  Uses” annotated “Comprehensive Development to include Wetland Restoration Area”, or  “Undetermined” zone on the approved San Tin Outline Zoning Plan No. S/YL-ST/8, any filling  of pond, including that to effect a chan"
+        },
+        {
+          "page": 24,
+          "excerpt": "- 17 -  S/STT/2    GREEN BELT    Column 1  Uses always permitted  Column 2  Uses that may be permitted with or  without conditions on application  to the Town Planning Board      Agricultural Use  Barbecue Spot  Government Use (Police Reporting Centre only)  Nature Reserve  Nature Trail  On-Farm Domestic Structure  Picnic Area  Public Convenience  Tent Camping Ground  Wild Animals Protection Area    Animal Boarding Establishment  Broadcasting, Television and/or Film Studio  Burial Ground  Columbarium (within a Reli"
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "parcel": {
+      "parcel_index": 0,
+      "zone_label": "G/IC",
+      "clean_zone_name": "G/IC",
+      "area_sqm": 803.74,
+      "area_ha": 0.0804
+    },
+    "bhc_overlaps_count": 0,
+    "bhc_overlaps": []
+  },
+  {
+    "parcel": {
+      "parcel_index": 1,
+      "zone_label": "OU",
+      "clean_zone_name": "OU (INNOVATION AND TECHNOLOGY)",
+      "area_sqm": 71385.88,
+      "area_ha": 7.1386
+    },
+    "bhc_overlaps_count": 2,
+    "bhc_overlaps": [
+      {
+        "bhc_row_id": 46,
+        "bhc_type": "BHCB",
+        "bhc_value": "35",
+        "overlap_sqm": 58816.84,
+        "overlap_pct_of_parcel": 82.39
+      },
+      {
+        "bhc_row_id": 45,
+        "bhc_type": "NBA",
+        "bhc_value": "NBA",
+        "overlap_sqm": 12569.04,
+        "overlap_pct_of_parcel": 17.61
+      }
+    ]
+  },
+  {
+    "parcel": {
+      "parcel_index": 2,
+      "zone_label": "G/IC(1)",
+      "clean_zone_name": "G/IC(1)",
+      "area_sqm": 14752.3,
+      "area_ha": 1.4752
+    },
+    "bhc_overlaps_count": 1,
+    "bhc_overlaps": [
+      {
+        "bhc_row_id": 22,
+        "bhc_type": "BHCB",
+        "bhc_value": "15",
+        "overlap_sqm": 14752.3,
+        "overlap_pct_of_parcel": 100.0
+      }
+    ]
+  },
+  {
+    "parcel": {
+      "parcel_index": 3,
+      "zone_label": "O",
+      "clean_zone_name": "O",
+      "area_sqm": 3792.04,
+      "area_ha": 0.3792
+    },
+    "bhc_overlaps_count": 0,
+    "bhc_overlaps": []
+  },
+  {
+    "parcel": {
+      "parcel_index": 4,
+      "zone_label": "G/IC",
+      "clean_zone_name": "G/IC",
+      "area_sqm": 2290.95,
+      "area_ha": 0.2291
+    },
+    "bhc_overlaps_count": 0,
+    "bhc_overlaps": []
+  }
+]

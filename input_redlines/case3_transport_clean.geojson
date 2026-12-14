@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "case3_transport_clean",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::2326" } },
+"features": [
+{ "type": "Feature", "properties": { "project_id": "case3_transport_clean", "project_name": "交通枢纽配套项目（纯净合规样本）" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 824768.433936013607308, 841655.733084999956191 ], [ 824768.433936013607308, 841775.733084999956191 ], [ 824918.433936013607308, 841775.733084999956191 ], [ 824918.433936013607308, 841655.733084999956191 ], [ 824768.433936013607308, 841655.733084999956191 ] ] ] } }
+]
+}
